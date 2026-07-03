@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /posji/
+
+Sitemap: https://tp1022.github.io/posji/sitemap.xml
