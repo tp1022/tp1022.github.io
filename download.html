@@ -3,25 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>漫蛙APP下载安装教程 - 安卓APK网盘获取方法</title>
-  <meta name="description" content="漫蛙APP下载安装详细步骤：如何通过百度网盘、夸克网盘获取安装包，安卓手机安装设置与常见问题解决。">
-  <meta name="keywords" content="漫蛙APP下载,漫蛙安装教程,漫蛙APK,漫蛙安卓下载,漫蛙网盘">
+  <title>漫蛙APP下载安装教程 - 安卓与iOS安装包获取方法</title>
+  <meta name="description" content="漫蛙APP下载安装详细步骤：安卓APK与iOS安装包获取方法、未知来源权限设置、安装后配置与常见问题处理。">
+  <meta name="keywords" content="漫蛙APP下载,漫蛙安装教程,漫蛙安卓下载,漫蛙iOS下载,漫蛙APK">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="download.html">
-  <meta property="og:title" content="漫蛙APP下载安装教程">
-  <meta property="og:description" content="漫蛙APP网盘下载与安卓安装步骤说明。">
+  <meta name="theme-color" content="#0f0f14">
+  <link rel="canonical" href="https://tp1022.github.io/download.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tp1022.github.io/download.html">
+  <meta property="og:title" content="漫蛙APP下载安装教程 - 安卓与iOS">
+  <meta property="og:description" content="漫蛙APP安卓与iOS安装包下载及安装步骤说明。">
+  <meta property="og:image" content="https://tp1022.github.io/img/logo.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="漫蛙APP下载">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="漫蛙APP下载安装教程 - 安卓与iOS">
+  <meta name="twitter:description" content="漫蛙APP安卓与iOS安装包下载及安装步骤说明。">
+  <meta name="twitter:image" content="https://tp1022.github.io/img/logo.png">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="style/main.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "漫蛙APP下载安装",
-    "description": "通过网盘获取漫蛙APP安装包并完成安装",
-    "step": [
-      {"@type": "HowToStep", "name": "选择网盘", "text": "点击百度网盘或夸克网盘链接进入分享页"},
-      {"@type": "HowToStep", "name": "保存文件", "text": "将APK安装包保存或下载到本地设备"},
-      {"@type": "HowToStep", "name": "安装应用", "text": "安卓设备开启未知来源权限后点击安装"}
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://tp1022.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "下载安装", "item": "https://tp1022.github.io/download.html" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "漫蛙APP下载安装",
+        "description": "按安卓或 iOS 获取漫蛙APP安装包并完成安装",
+        "step": [
+          { "@type": "HowToStep", "name": "选择平台", "text": "根据手机系统点击安卓下载或 iOS 下载进入分享页" },
+          { "@type": "HowToStep", "name": "保存文件", "text": "将安装包保存或下载到本地设备" },
+          { "@type": "HowToStep", "name": "安装应用", "text": "安卓设备开启未知来源权限后点击安装；iOS 按网盘内说明操作" }
+        ]
+      }
     ]
   }
   </script>
@@ -31,10 +53,13 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="logo-wrap" href="index.html">
-      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36">
+      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36" fetchpriority="high">
       <span>漫蛙APP</span>
     </a>
-    <nav aria-label="主导航">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
       <ul class="nav-links">
         <li><a href="index.html">首页</a></li>
         <li><a href="download.html" class="active">下载安装</a></li>
@@ -58,11 +83,11 @@
       <span class="hero-badge">安装教程</span>
       <h1>漫蛙APP下载与安装</h1>
       <p class="hero-desc">
-        以下步骤基于个人在安卓设备上的安装经验整理，不同手机系统界面可能略有差异。
+        按手机系统选择安卓或 iOS 下载入口，以下步骤基于常见机型安装经验整理，界面可能略有差异。
       </p>
       <div class="download-btns">
-        <a class="btn btn-primary" href="https://pan.baidu.com/s/59SgN693eQiRCdJ_MhF8hjg" target="_blank" rel="noopener noreferrer">百度网盘下载</a>
-        <a class="btn btn-quark" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="noopener noreferrer">夸克网盘下载</a>
+        <a class="btn btn-android" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">安卓下载</a>
+        <a class="btn btn-ios" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">iOS下载</a>
       </div>
     </div>
   </section>
@@ -71,12 +96,12 @@
     <div class="container">
       <article class="article">
         <h2>一、获取安装包</h2>
-        <p>本页提供两个网盘渠道，均为个人备份分享，可按习惯任选其一：</p>
+        <p>本页按系统提供两个下载入口，链接均为个人备份分享，可按手机系统选择：</p>
         <ul>
-          <li><strong>百度网盘</strong>：适合已安装百度网盘 App 的用户，可直接转存至个人网盘后再下载。</li>
-          <li><strong>夸克网盘</strong>：下载速度相对稳定，同样支持手机端直接保存安装包。</li>
+          <li><strong>安卓下载</strong>：获取 APK 安装包，适用于绝大多数安卓手机。</li>
+          <li><strong>iOS下载</strong>：获取 iOS 相关安装资源，请按网盘内说明操作。</li>
         </ul>
-        <p>网盘内通常包含 APK 安装文件，部分版本可能附带简要说明文本，请以实际文件为准。</p>
+        <p>网盘内通常包含安装文件，部分版本可能附带简要说明文本，请以实际文件为准。</p>
 
         <h2>二、安卓设备安装步骤</h2>
         <ol class="steps">
@@ -89,8 +114,8 @@
 
         <h2>三、iOS 设备说明</h2>
         <p>
-          漫蛙主要为安卓平台提供 APK 安装包。iOS 用户若网盘内有相关说明文档，请按文档指引操作。
-          由于 iOS 系统对第三方应用安装限制较多，具体可行性因版本而异，请自行评估。
+          点击「iOS下载」可获取 iOS 相关安装资源。由于 iOS 系统对第三方应用安装限制较多，
+          请务必按网盘内说明文档操作，具体可行性因系统版本而异，请自行评估。
         </p>
 
         <h2>四、安装后建议</h2>
@@ -119,13 +144,7 @@
       <a href="features.html">功能介绍</a>
       <a href="guide.html">使用指南</a>
       <a href="faq.html">常见问题</a>
-    </nav>
-    <nav class="friend-links" aria-label="友情链接">
-      <p class="friend-links-title">友情链接</p>
-      <ul class="friend-links-list">
-        <li><a href="https://www.sharedbk.com" target="_blank" rel="noopener noreferrer" title="共享博客">共享博客</a></li>
-        <li><a href="https://www.pjxi.com" target="_blank" rel="noopener noreferrer" title="POS办理">POS办理</a></li>
-      </ul>
+      <a href="sitemap.txt">网站地图</a>
     </nav>
     <div class="disclaimer">
       <strong>页面说明</strong><br>
@@ -142,8 +161,8 @@
     <span>获取漫蛙APP安装包</span>
   </div>
   <div class="float-bar-btns">
-    <a class="btn btn-primary" href="https://pan.baidu.com/s/59SgN693eQiRCdJ_MhF8hjg" target="_blank" rel="noopener noreferrer">百度网盘</a>
-    <a class="btn btn-quark" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="noopener noreferrer">夸克网盘</a>
+    <a class="btn btn-android" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">安卓下载</a>
+    <a class="btn btn-ios" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">iOS下载</a>
   </div>
 </div>
 

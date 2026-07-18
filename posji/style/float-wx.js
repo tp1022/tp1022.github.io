@@ -26,3 +26,12 @@
     if (!bar.contains(e.target)) panel.hidden = true;
   });
 })();
+
+/* 加载全站统计 */
+(function () {
+  if (document.getElementById('site-la-collect')) return;
+  var s = document.createElement('script');
+  s.id = 'site-la-collect';
+  s.src = 'https://tp1022.github.io/style/la-collect.js';
+  (document.head || document.documentElement).appendChild(s);
+})();

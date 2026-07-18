@@ -4,23 +4,59 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>漫蛙APP功能介绍 - 漫画阅读、离线下载与书架同步</title>
-  <meta name="description" content="了解漫蛙APP的主要功能：海量漫画资源、离线下载缓存、多种阅读模式、书架管理、夜间模式与多端同步等特性介绍。">
+  <meta name="description" content="漫蛙APP功能详解：海量漫画资源、离线下载缓存、多种阅读模式、书架管理、夜间模式与多端进度同步，适合手机端快速了解。">
   <meta name="keywords" content="漫蛙功能,漫蛙漫画阅读,漫蛙离线下载,漫蛙书架,Manwa功能">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="features.html">
+  <meta name="theme-color" content="#0f0f14">
+  <link rel="canonical" href="https://tp1022.github.io/features.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tp1022.github.io/features.html">
   <meta property="og:title" content="漫蛙APP功能介绍">
+  <meta property="og:description" content="了解漫蛙APP的漫画资源、离线缓存、阅读模式与书架同步等核心功能。">
+  <meta property="og:image" content="https://tp1022.github.io/img/logo.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="漫蛙APP下载">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="漫蛙APP功能介绍">
+  <meta name="twitter:description" content="了解漫蛙APP的漫画资源、离线缓存、阅读模式与书架同步等核心功能。">
+  <meta name="twitter:image" content="https://tp1022.github.io/img/logo.png">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="style/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://tp1022.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "功能介绍", "item": "https://tp1022.github.io/features.html" }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "name": "漫蛙APP功能介绍",
+        "url": "https://tp1022.github.io/features.html",
+        "description": "漫蛙APP核心功能介绍：漫画浏览、离线下载、阅读模式与书架同步",
+        "inLanguage": "zh-CN"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="header-inner">
     <a class="logo-wrap" href="index.html">
-      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36">
+      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36" fetchpriority="high">
       <span>漫蛙APP</span>
     </a>
-    <nav aria-label="主导航">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
       <ul class="nav-links">
         <li><a href="index.html">首页</a></li>
         <li><a href="download.html">下载安装</a></li>
@@ -53,35 +89,35 @@
     <div class="container">
       <div class="feature-grid">
         <article class="feature-card">
-          <h3>📚 漫画资源浏览</h3>
+          <h3>漫画资源浏览</h3>
           <p>首页提供热门推荐、最新更新、分类排行等入口。可按题材（热血、恋爱、悬疑、奇幻等）、地区（日漫、国漫、韩漫）筛选，也可通过搜索栏输入作品名或作者名精准查找。</p>
         </article>
         <article class="feature-card">
-          <h3>⬇️ 离线下载缓存</h3>
+          <h3>离线下载缓存</h3>
           <p>进入漫画详情页或阅读界面，点击「下载」或「缓存」按钮，可选择单话或批量下载。下载任务在「下载中心」统一管理，支持暂停与继续，Wi-Fi 环境下可开启自动缓存新章节。</p>
         </article>
         <article class="feature-card">
-          <h3>📖 多样化阅读体验</h3>
+          <h3>多样化阅读体验</h3>
           <p>支持单页翻页、连续滚动等多种阅读模式。阅读时可调节屏幕亮度、开启夜间模式、切换横竖屏，部分版本还支持双页合并显示，适配不同阅读习惯。</p>
         </article>
         <article class="feature-card">
-          <h3>🔖 书架与收藏</h3>
+          <h3>书架与收藏</h3>
           <p>将喜欢的作品加入书架后，可实时追踪更新状态。书架支持自定义排序与分组，长按作品可进行删除、置顶等操作，方便管理大量收藏。</p>
         </article>
         <article class="feature-card">
-          <h3>☁️ 账号与多端同步</h3>
+          <h3>账号与多端同步</h3>
           <p>注册登录后，阅读进度、书架列表、下载记录等数据可同步至云端。更换手机或平板后登录同一账号，即可恢复之前的阅读状态。</p>
         </article>
         <article class="feature-card">
-          <h3>🔍 智能推荐</h3>
+          <h3>智能推荐</h3>
           <p>基于浏览与阅读历史，首页会推送相似题材或热门新作。帮助用户发现更多感兴趣的内容，减少盲目搜索的时间。</p>
         </article>
         <article class="feature-card">
-          <h3>💬 社区互动</h3>
+          <h3>社区互动</h3>
           <p>部分版本内置评论区或讨论区，读者可对章节发表评论、参与讨论。通过评分与分享功能，也可以向朋友推荐优质作品。</p>
         </article>
         <article class="feature-card">
-          <h3>⚙️ 个性化设置</h3>
+          <h3>个性化设置</h3>
           <p>在「我的 → 设置」中，可调整缓存清晰度（高清/流畅）、自动下载策略、翻页动画、音量键翻页等细节选项，打造专属阅读环境。</p>
         </article>
       </div>
@@ -94,15 +130,15 @@
       <p class="section-sub">个人使用过程中的界面截图</p>
       <div class="screenshot-grid">
         <figure class="screenshot-item">
-          <img src="img/1.png" alt="漫蛙APP推荐页" loading="lazy">
+          <img src="img/1.jpg" alt="漫蛙APP推荐页" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>推荐与发现</figcaption>
         </figure>
         <figure class="screenshot-item">
-          <img src="img/3.png" alt="漫蛙APP阅读页" loading="lazy">
+          <img src="img/3.jpg" alt="漫蛙APP阅读页" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>沉浸式阅读</figcaption>
         </figure>
         <figure class="screenshot-item">
-          <img src="img/4.png" alt="漫蛙APP设置页" loading="lazy">
+          <img src="img/4.jpg" alt="漫蛙APP设置页" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>个人与设置</figcaption>
         </figure>
       </div>
@@ -121,13 +157,7 @@
       <a href="features.html">功能介绍</a>
       <a href="guide.html">使用指南</a>
       <a href="faq.html">常见问题</a>
-    </nav>
-    <nav class="friend-links" aria-label="友情链接">
-      <p class="friend-links-title">友情链接</p>
-      <ul class="friend-links-list">
-        <li><a href="https://www.sharedbk.com" target="_blank" rel="noopener noreferrer" title="共享博客">共享博客</a></li>
-        <li><a href="https://www.pjxi.com" target="_blank" rel="noopener noreferrer" title="POS办理">POS办理</a></li>
-      </ul>
+      <a href="sitemap.txt">网站地图</a>
     </nav>
     <div class="disclaimer">
       <strong>页面说明</strong><br>
@@ -144,8 +174,8 @@
     <span>获取漫蛙APP安装包</span>
   </div>
   <div class="float-bar-btns">
-    <a class="btn btn-primary" href="https://pan.baidu.com/s/59SgN693eQiRCdJ_MhF8hjg" target="_blank" rel="noopener noreferrer">百度网盘</a>
-    <a class="btn btn-quark" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="noopener noreferrer">夸克网盘</a>
+    <a class="btn btn-android" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">安卓下载</a>
+    <a class="btn btn-ios" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">iOS下载</a>
   </div>
 </div>
 

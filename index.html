@@ -3,24 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>漫蛙APP下载 - 漫画阅读应用安装包获取</title>
-  <meta name="description" content="漫蛙是一款漫画阅读类应用，支持离线下载、书架同步与多种阅读模式。本页为个人整理的静态模板，提供漫蛙APP安装包网盘下载链接与使用说明。">
-  <meta name="keywords" content="漫蛙APP,漫蛙下载,漫蛙漫画,漫画阅读APP,漫蛙安装包,Manwa">
+  <title>漫蛙APP下载 - 安卓与iOS漫画阅读应用安装包</title>
+  <meta name="description" content="漫蛙APP官方风格下载页：支持安卓与iOS安装包获取，离线缓存、书架同步、多种阅读模式。手机一键下载，附安装与使用说明。">
+  <meta name="keywords" content="漫蛙APP,漫蛙下载,漫蛙漫画,漫蛙安卓下载,漫蛙iOS下载,漫画阅读APP">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="index.html">
+  <meta name="theme-color" content="#0f0f14">
+  <link rel="canonical" href="https://tp1022.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="漫蛙APP下载 - 漫画阅读应用">
-  <meta property="og:description" content="个人整理的漫蛙APP下载页面，提供百度网盘与夸克网盘安装包获取方式。">
-  <meta property="og:image" content="img/logo.png">
+  <meta property="og:url" content="https://tp1022.github.io/">
+  <meta property="og:title" content="漫蛙APP下载 - 安卓与iOS漫画阅读应用">
+  <meta property="og:description" content="漫蛙APP安卓与iOS安装包下载，支持离线缓存、书架同步与多种阅读模式。">
+  <meta property="og:image" content="https://tp1022.github.io/img/logo.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="漫蛙APP下载">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="漫蛙APP下载 - 安卓与iOS漫画阅读应用">
+  <meta name="twitter:description" content="漫蛙APP安卓与iOS安装包下载，支持离线缓存与书架同步。">
+  <meta name="twitter:image" content="https://tp1022.github.io/img/logo.png">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="style/main.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "漫蛙APP下载",
-    "description": "漫蛙漫画阅读应用下载与介绍页面",
-    "inLanguage": "zh-CN"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "漫蛙APP下载",
+        "url": "https://tp1022.github.io/",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "WebPage",
+        "name": "漫蛙APP下载",
+        "url": "https://tp1022.github.io/",
+        "description": "漫蛙APP安卓与iOS安装包下载与介绍页面",
+        "inLanguage": "zh-CN",
+        "isPartOf": { "@type": "WebSite", "url": "https://tp1022.github.io/" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "漫蛙APP",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "面向漫画爱好者的阅读类应用，支持离线缓存、书架管理与多种阅读模式。",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY"
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -29,10 +62,13 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="logo-wrap" href="index.html">
-      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36">
+      <img src="img/logo.png" alt="漫蛙APP图标" width="36" height="36" fetchpriority="high">
       <span>漫蛙APP</span>
     </a>
-    <nav aria-label="主导航">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
       <ul class="nav-links">
         <li><a href="index.html" class="active">首页</a></li>
         <li><a href="download.html">下载安装</a></li>
@@ -47,15 +83,15 @@
 <main>
   <section class="hero">
     <div class="container">
-      <span class="hero-badge">个人收藏 · 静态模板页</span>
+      <span class="hero-badge">安卓 · iOS 双端下载</span>
       <h1>漫蛙APP — 漫画阅读应用下载</h1>
       <p class="hero-desc">
         漫蛙（Manwa）是一款面向漫画爱好者的阅读类应用，涵盖日漫、国漫、韩漫等多种题材，
-        支持离线缓存、书架管理与个性化阅读设置。本页整理自个人使用体验，供有需要的朋友参考获取。
+        支持离线缓存、书架管理与个性化阅读设置。按手机系统选择下方入口即可获取安装包。
       </p>
       <div class="download-btns" id="download">
-        <a class="btn btn-primary" href="https://pan.baidu.com/s/59SgN693eQiRCdJ_MhF8hjg" target="_blank" rel="noopener noreferrer">百度网盘下载</a>
-        <a class="btn btn-quark" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="noopener noreferrer">夸克网盘下载</a>
+        <a class="btn btn-android" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">安卓下载</a>
+        <a class="btn btn-ios" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">iOS下载</a>
       </div>
     </div>
   </section>
@@ -99,19 +135,19 @@
       <p class="section-sub">以下为个人使用时截取的界面示意，实际以安装版本为准</p>
       <div class="screenshot-grid">
         <figure class="screenshot-item">
-          <img src="img/1.png" alt="漫蛙APP首页界面截图" loading="lazy" width="400" height="800">
+          <img src="img/1.jpg" alt="漫蛙APP首页界面截图" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>首页浏览</figcaption>
         </figure>
         <figure class="screenshot-item">
-          <img src="img/2.png" alt="漫蛙APP分类浏览界面截图" loading="lazy" width="400" height="800">
+          <img src="img/2.jpg" alt="漫蛙APP分类浏览界面截图" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>分类检索</figcaption>
         </figure>
         <figure class="screenshot-item">
-          <img src="img/3.png" alt="漫蛙APP漫画阅读界面截图" loading="lazy" width="400" height="800">
+          <img src="img/3.jpg" alt="漫蛙APP漫画阅读界面截图" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>阅读界面</figcaption>
         </figure>
         <figure class="screenshot-item">
-          <img src="img/4.png" alt="漫蛙APP个人中心界面截图" loading="lazy" width="400" height="800">
+          <img src="img/4.jpg" alt="漫蛙APP个人中心界面截图" loading="lazy" width="400" height="800" decoding="async">
           <figcaption>个人中心</figcaption>
         </figure>
       </div>
@@ -123,7 +159,7 @@
       <h2 class="section-title">快速上手</h2>
       <p class="section-sub">简要安装与使用流程</p>
       <ol class="steps">
-        <li>点击上方「百度网盘」或「夸克网盘」按钮，将安装包保存至手机或电脑。</li>
+        <li>根据手机系统点击上方「安卓下载」或「iOS下载」按钮，将安装包保存至手机或电脑。</li>
         <li>安卓设备下载 APK 后，在系统设置中允许「未知来源」并完成安装；iOS 需参考网盘内说明。</li>
         <li>打开应用，可按提示注册或登录账号，也可先以游客模式浏览部分内容。</li>
         <li>通过搜索或分类找到感兴趣的漫画，点击进入详情页即可开始阅读。</li>
@@ -144,6 +180,8 @@
       <a href="features.html">功能介绍</a>
       <a href="guide.html">使用指南</a>
       <a href="faq.html">常见问题</a>
+      <a href="posji/">POS机办理</a>
+      <a href="sitemap.txt">网站地图</a>
     </nav>
     <nav class="friend-links" aria-label="友情链接">
       <p class="friend-links-title">友情链接</p>
@@ -173,8 +211,8 @@
     <span>获取漫蛙APP安装包</span>
   </div>
   <div class="float-bar-btns">
-    <a class="btn btn-primary" href="https://pan.baidu.com/s/59SgN693eQiRCdJ_MhF8hjg" target="_blank" rel="noopener noreferrer">百度网盘</a>
-    <a class="btn btn-quark" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="noopener noreferrer">夸克网盘</a>
+    <a class="btn btn-android" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">安卓下载</a>
+    <a class="btn btn-ios" href="https://pan.quark.cn/s/d397ef654fc5" target="_blank" rel="nofollow noopener noreferrer">iOS下载</a>
   </div>
 </div>
 
