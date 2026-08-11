@@ -1,4 +1,21 @@
 (function () {
+  var DOWNLOAD = {
+    androidPc: 'https://pan.quark.cn/s/5dcae8647e81',
+    androidMobile: 'https://short.tiankongshuyu.cn/tksy/3095-10087-358d4c4de7eb4717935daad4fcf5ba89.apk',
+    ios: 'https://pan.quark.cn/s/5dcae8647e81'
+  };
+
+  var isMobile = /Android|iPhone|iPod|iPad|Mobile|Windows Phone|BlackBerry|webOS/i.test(navigator.userAgent)
+    || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent));
+  var androidUrl = isMobile ? DOWNLOAD.androidMobile : DOWNLOAD.androidPc;
+
+  document.querySelectorAll('a.btn-android').forEach(function (link) {
+    link.href = androidUrl;
+  });
+  document.querySelectorAll('a.btn-ios').forEach(function (link) {
+    link.href = DOWNLOAD.ios;
+  });
+
   var bar = document.getElementById('floatBar');
   if (bar) {
     var threshold = 300;
