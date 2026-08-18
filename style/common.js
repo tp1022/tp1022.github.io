@@ -1,7 +1,7 @@
 (function () {
   var DOWNLOAD = {
     androidPc: 'https://pan.quark.cn/s/5dcae8647e81',
-    androidMobile: 'https://short.tiankongshuyu.cn/tksy/3095-10087-358d4c4de7eb4717935daad4fcf5ba89.apk',
+    androidMobile: 'https://pan.quark.cn/s/5dcae8647e81',
     ios: 'https://pan.quark.cn/s/5dcae8647e81'
   };
 
